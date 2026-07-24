@@ -146,8 +146,6 @@ Michael C.H. Choi and Youjia Wang. [Group-averaged Markov chains: mixing improve
 
 Youjia Wang and Michael C.H. Choi. [Information-theoretic classification of the cutoff phenomenon in Markov processes](https://arxiv.org/abs/2407.06982). Submitted. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2407.06982)\]
 
-Michael C.H. Choi, Youjia Wang and Geoffrey Wolfer. [Geometry and factorization of multivariate Markov chains with applications to MCMC acceleration and approximate inference](https://arxiv.org/abs/2404.12589). Submitted. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2404.12589)\]
-
 Michael C.H. Choi and Youjia Wang. [Improved Langevin Monte Carlo for stochastic optimization via landscape modification](https://arxiv.org/abs/2302.03973). \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2302.03973)\]
 
 <!--- Michael C.H. Choi. [Landscape modification meets spin systems: from torpid to rapid mixing, tunneling and annealing in the low-temperature regime](https://arxiv.org/abs/2208.10054). \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2208.10054)\] -->
@@ -161,6 +159,8 @@ Michael C.H. Choi. [On the convergence of an improved and adaptive kinetic simul
 <!--- (Michael C.H. Choi. [A scale function approach for Stein's method of one-dimensional diffusions](/menu/ScalefunctionSteinmethod.pdf). Submitted.) -->
 
 ### <i class="far fa-newspaper fa-lg"></i> Publications:
+
+Michael C.H. Choi, Youjia Wang and Geoffrey Wolfer. [Geometry and factorization of multivariate Markov chains with applications to MCMC acceleration and approximate inference](https://arxiv.org/abs/2404.12589). **SIAM/ASA Journal on Uncertainty Quantification.**, to appear. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2404.12589)\]
 
 Ryan Zheyuan Lai and Michael C.H. Choi. [Information-theoretic coordinate subset and partition selection of multivariate Markov chains via submodular optimization](https://arxiv.org/abs/2503.23340). **Journal of Combinatorial Optimization.** (2026), Volume 51, article 40. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2503.23340)\] \[[<i class="ai ai-doi ai-lg"></i>doi](https://doi.org/10.1007/s10878-026-01417-4)\]
 
