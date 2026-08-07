@@ -7,6 +7,8 @@ title: Teaching
 
 ## Instructor@NUS:
 
+AY2026/27 Semester 1 - ST5221 Stochastic Processes and Applications
+
 AY2025/26 Semester 2 - ST2132 Mathematical Statistics
 
 AY2024/25 Semester 2 - ST2132 Mathematical Statistics
