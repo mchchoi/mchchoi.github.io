@@ -19,7 +19,8 @@ Undergraduate/RA/IRR/UROPS/FYP/Capstone/master/MPhil students:
         <li>
             <p><strong>Ryan Lim</strong> (NUS FYP, NUS FoS Outstanding Undergraduate Researcher Prize (OURP), 2025/26, <a href="https://www.science.nus.edu.sg/blog/2026/08/bold-young-minds/">NUS FoS news</a>)</p>
             <ul>
-                <li>Group-averaged Markov chains</li>
+                <li>Topic: Group-averaged Markov chains</li>
+              <li><strong>Accepted paper:</strong> <a href="https://arxiv.org/abs/2604.12334">On additive averaging kernels for finite Markov chains</a> (<em>accepted at Japanese Journal of Statistics and Data Science</em>)</li>
             </ul>
         </li>
         <li>
