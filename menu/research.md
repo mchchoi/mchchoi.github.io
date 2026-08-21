@@ -160,7 +160,7 @@ Michael C.H. Choi. [On the convergence of an improved and adaptive kinetic simul
 
 ### <i class="far fa-newspaper fa-lg"></i> Publications:
 
-Ryan J.Y. Lim and Michael C.H. Choi. [On additive averaging kernels for finite Markov chains](https://arxiv.org/abs/2604.12334). **Japanese Journal of Statistics and Data Science** (Special issue on "Recent Advances in Dynamical Monte Carlo methods"), to appear. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2604.12334)\]
+Ryan J.Y. Lim and Michael C.H. Choi. [On additive averaging kernels for finite Markov chains](https://arxiv.org/abs/2604.12334). **Japanese Journal of Statistics and Data Science** (Special issue on "Recent Advances in Dynamical Monte Carlo methods"), to appear. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2604.12334)\] \[[<i class="ai ai-doi ai-lg"></i>doi](https://doi.org/10.1007/s42081-026-00373-x)\]
 
 Michael C.H. Choi, Youjia Wang and Geoffrey Wolfer. [Geometry and factorization of multivariate Markov chains with applications to MCMC acceleration and approximate inference](https://arxiv.org/abs/2404.12589). **SIAM/ASA Journal on Uncertainty Quantification**, to appear. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2404.12589)\] \[[<i class="fas fa-file-pdf fa-sm"></i> Slides](https://www.dropbox.com/scl/fi/0m19d7sdofbh75a4f5cdf/main.pdf?rlkey=m9ddxdiiug39b428a0npu0wy8&st=jdnrra9m&dl=0)\]
 
