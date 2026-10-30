@@ -136,6 +136,12 @@ Left: local Metropolis-Hastings. Right: Adaptive group-averaged Metropolis-Hasti
 
 ### <i class="fas fa-pen fa-lg"></i> Preprints: 
 
+Michael C.H. Choi and Youjia Wang. [Bregman projections and partition design for accelerating finite Markov chains](https://arxiv.org/abs/2610.39239). Preprint. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2610.39239)\] 
+
+Michael C.H. Choi. [From torpid to rapid mixing: group averaging for a weakly interacting Ising star](https://arxiv.org/abs/2609.15023). Preprint. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2609.15023)\] 
+
+Michael C.H. Choi and Youjia Wang. [Spectral partitioning for k-block averaging kernels of finite Markov chains](https://arxiv.org/abs/2608.21466). Preprint. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2608.21466)\] 
+
 Ryan J.Y. Lim and Michael C.H. Choi. [Optimising two-block averaging kernels to speed up Markov chains](https://arxiv.org/abs/2603.10318). Preprint. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2603.10318)\] \[[<i class="fas fa-file-pdf fa-sm"></i> Slides](https://www.dropbox.com/scl/fi/xgrvbdi6bpgomp50vixxk/two-block-averaging-slides.pdf?rlkey=6do4u3zfir1dpvbzqlpamk6ks&e=1&dl=0)\]
 
 Michael C.H. Choi, Ryan J.Y. Lim and Youjia Wang. [Group-averaged Markov chains II: tuning of group action in finite state space](https://arxiv.org/abs/2512.13067). Preprint. \[[<i class="ai ai-arxiv ai-lg"></i>arXiv](https://arxiv.org/abs/2512.13067)\]
